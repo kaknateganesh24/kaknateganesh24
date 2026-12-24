@@ -31,3 +31,11 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kaknateganesh24&theme=tokyonight&hide_border=true" />
 </p>
+### 🏆 LeetCode & Problem Solving
+- **SQL 50:** 27 / 50 solved
+- **Total Solved:** 119 (74 Easy • 45 Medium) • 92 in Python
+- **Badges:** 100 Days Badge 2026 • 50 Days Badge • Max Streak: 42 days
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/KaknateGanesh?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+</p>
