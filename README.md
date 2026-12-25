@@ -1,41 +1,57 @@
-<h1 align="center">Hi 👋, I'm Ganesh Kaknate</h1>
-<h3 align="center">2nd-Year B.E. CSE (AI & ML) Student | Building AI/ML & Full-Stack Apps</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaknateganesh24&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ganesh%20Kaknate&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-### 👨‍💻 About Me
-- 🎓 Pursuing B.E. in Computer Science & Engineering (AI & ML) at VIVA Institute of Technology
-- 🔭 Building projects like **ScholarSync**, **TrustLayer**, and **Stradale Motors**
-- 🌱 Practicing DSA in **Python** & **SQL 50** on LeetCode
-- 💻 Tech stack: **Python, Java Spring Boot, TypeScript, React, FastAPI, OpenCV, YOLOv8**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=CSE+(AI+%26+ML)+Student;Building+AI%2FML+%26+Full-Stack+Apps;119+LeetCode+Problems+Solved" alt="Typing intro" />
 
-### 🛠️ Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+</div>
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaknateganesh24&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaknateganesh24&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=kaknateganesh24&theme=tokyonight&hide_border=true" />
-</p>
-### 🏆 LeetCode & Problem Solving
-- **SQL 50:** 27 / 50 solved
-- **Total Solved:** 119 (74 Easy • 45 Medium) • 92 in Python
-- **Badges:** 100 Days Badge 2026 • 50 Days Badge • Max Streak: 42 days
+- 🎓 2nd-year B.E. CSE (AI & ML), VIVA Institute of Technology
+- 🌱 Practicing DSA in **Python** and **SQL 50** on LeetCode
+- 🎯 Open to Software Engineering and AI/ML internships
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/KaknateGanesh?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
-</p>
+## 🚀 Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🎓 [**ScholarSync**](https://github.com/kaknateganesh24/ScholarSync) | Scholarship discovery and combination engine for Indian students | React, Vite |
+| 🛡️ **TrustLayer** | AI platform for digital authenticity and trust | React, FastAPI, Gemini API |
+| 🏎️ **Stradale Motors** | Java web application | Spring Boot, H2 |
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,ts,react,fastapi,spring,opencv,git,github&perline=5" alt="Python, Java, TypeScript, React, FastAPI, Spring, OpenCV, Git, GitHub" />
+
+</div>
+
+**Also:** SQL, YOLOv8
+
+## 🏆 LeetCode & Problem Solving
+
+| Total Solved | Easy | Medium | SQL 50 | Max Streak |
+|:---:|:---:|:---:|:---:|:---:|
+| **119** | 74 | 45 | 27/50 | 42 days |
+
+🏅 100 Days Badge 2026 • 50 Days Badge
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/KaknateGanesh?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
+
+</div>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=kaknateganesh24&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaknateganesh24&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+
+</div>
